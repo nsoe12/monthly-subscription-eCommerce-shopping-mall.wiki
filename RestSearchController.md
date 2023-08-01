@@ -1,3 +1,4 @@
+```java
 @RestController //화면 전환 이뤄지지 않음
 @RequiredArgsConstructor
 @Slf4j
@@ -32,3 +33,4 @@ public class RestSearchController {
         adminService.statusModify(sellerDto);
 
     }
+```
